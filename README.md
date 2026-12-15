@@ -1,3 +1,5 @@
+[在线观看 / WATCH](https://sunrise-zero-2099.vercel.app)
+
 # 第零次日出　/　SUNRISE ZERO
 
 ![Key art](site/poster.jpg)

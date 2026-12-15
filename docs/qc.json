@@ -1,0 +1,26 @@
+{
+  "sha256": "d8a4908fa5897ad87c43fb7b8a6eeca58cd5cbb6361fcd40e602f1e1fb6d6cc3",
+  "streams": [
+    {
+      "codec_name": "h264",
+      "duration": "90.000000",
+      "nb_frames": "2700",
+      "start_time": "0.000000"
+    },
+    {
+      "codec_name": "aac",
+      "duration": "90.000000",
+      "nb_frames": "4220",
+      "start_time": "0.000000"
+    }
+  ],
+  "near_black": [],
+  "near_white": [],
+  "large_changes": [
+    1728,
+    1776,
+    1824,
+    1872,
+    2496
+  ]
+}
