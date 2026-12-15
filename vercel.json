@@ -1,0 +1,1 @@
+{"buildCommand":"npm run build","outputDirectory":"dist","headers":[{"source":"/sunrise.mp4","headers":[{"key":"Content-Type","value":"video/mp4"}]}]}

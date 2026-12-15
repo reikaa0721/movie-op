@@ -1,0 +1,1 @@
+{"name":"sunrise-zero","private":true,"scripts":{"build":"node build.mjs"}}
